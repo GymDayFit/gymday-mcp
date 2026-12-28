@@ -1,0 +1,19 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.GymDayFit/gymday-mcp",
+  "title": "GymDay - Free Strength Workout Log & AI Tracker",
+  "description": "Connect Claude or ChatGPT to your free GymDay strength-training log via OAuth MCP: search exercises, read workouts, plans and progress, and log sets or bodyweight.",
+  "status": "active",
+  "version": "1.0.0",
+  "websiteUrl": "https://gymday.fit/",
+  "repository": {
+    "url": "https://github.com/GymDayFit/gymday-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gymday.fit/mcp"
+    }
+  ]
+}
